@@ -1,4 +1,4 @@
-# Building an AI Video Director and Editing Skills Library
+# Welcome, Claude Code Video Editing Skills and Prompts
 
 Most AI video tools fail the same way. You type "make it cinematic" or "make it engaging" and get something you can't steer, can't fix and can't reuse.
 
